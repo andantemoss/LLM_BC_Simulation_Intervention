@@ -1,0 +1,21 @@
+Variables: 
+!<INPUT 0>!: Stuff Learnt
+
+<commentblockmarker>###</commentblockmarker>
+!<INPUT 0>!
+---
+Above is something the interviewee ("Item 1") experienced.
+
+Task:
+1. Rate the usefulness of this knowledge on a scale from 0 to 100, where 0 represents 'not important' and 100 represents 'very important'.
+2. Write how a person would recall it, not copying the exact words. Keep it as short as possible, more words if important and less words if not important.
+
+Hint: If the interviewee's answer is correct, the info is of low importance since it does not change the person's understanding.
+
+Output format: JSON dictionary with the following structure:
+{
+  "Item 1": {
+    "importance": <int importance score (0-100)>,
+    "summary": "<short memory trace>"
+  }
+}

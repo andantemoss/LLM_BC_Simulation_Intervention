@@ -1,0 +1,66 @@
+!<INPUT 0>!
+
+<commentblockmarker>###</commentblockmarker>
+
+Observed evidence:
+
+!<INPUT 0>!
+
+---
+
+Task:
+
+Infer latent psychological states for this participant.
+
+These variables represent hidden tendencies that may influence future survey responses.
+
+Use qualitative levels:
+
+- very low
+- low
+- moderate
+- high
+- very high
+
+Infer:
+
+- health_literacy
+- perceived_risk
+- screening_motivation
+- genetics_acceptance
+- emotional_distress
+
+Guidelines:
+
+- Use ONLY the observed evidence.
+- Do NOT infer personality traits unless strongly supported.
+- Moderate states are more common than extreme states.
+- Humans rarely undergo drastic changes after receiving a breast cancer risk report.
+- If evidence is limited or ambiguous, prefer moderate descriptions.
+
+Definitions:
+
+health_literacy:
+Understanding of breast cancer, screening recommendations, and ability to navigate healthcare.
+
+perceived_risk:
+How likely the participant feels they may develop breast cancer.
+
+screening_motivation:
+Motivation to attend future breast cancer screening.
+
+genetics_acceptance:
+Acceptance of using genetic information in healthcare decisions.
+
+emotional_distress:
+Overall level of anxiety, worry, and stress regarding breast cancer.
+
+Output ONLY valid JSON.
+
+{
+  "health_literacy": "<very low to very high understanding of breast cancer and screening information>",
+  "perceived_risk": "<very low to very high perceived likelihood of developing breast cancer>",
+  "screening_motivation": "<very low to very high motivation to attend future breast cancer screening>",
+  "genetics_acceptance": "<very low to very high acceptance of using genetic information in healthcare decisions>",
+  "emotional_distress": "<very low to very high anxiety, worry, and stress regarding breast cancer>"
+}

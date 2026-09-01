@@ -1,0 +1,23 @@
+=====
+Question:
+
+!<INPUT 1>!
+
+-----
+Requirements:
+- Provide a full probability distribution across all options.
+- Weights must sum to 100.
+- Response is the highest-weight option.
+
+
+Output Valid JSON with format:
+
+{
+  "Q": "<question>",
+  "Response": "Choose the most sensible answer",
+  "ResponseDistribution": {
+    <for EACH option in the question, include an entry "option_value": weight_out_of_100>
+  },
+  "Reasoning": "<reasoning on which option makes the most sense for you>"
+}
+

@@ -1,0 +1,50 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# agent data bank
+agent_bank/populations/
+
+# ignore json outputs
+environment/interview_run/*.json
+environment/survey_run/*.json
+environment/survey_run/responses.csv
+.DS_Store
+**/.DS_Store
+
+# ignore testing folder
+testing/
+
+# ignore settings file
+simulation_engine/settings.py
+
+# ignore ipynb
+*.ipynb
+!Topic_Extraction.ipynb
+
+# ignore outputs folder
+02_MODEL_OUTPUTS/
+
+# ignore inputs folder
+01_MODEL_INPUTS/
+
+# ignore images and pdf
+*.pdf
+# *.png
+Sample risk reports/
+Evaluation/images/*.png
+
+# ignore individual Data
+Individual_Data.csv
+Individual_Data old.csv
+
+# ignore interview folders
+environment/interview/
+environment/interview_run/

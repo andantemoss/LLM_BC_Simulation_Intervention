@@ -1,0 +1,3 @@
+question,type,options,ground_truth_counts,include_instruction,Section_Type
+How happy are you feeling today? (1=Not Happy, 7=Very happy),numerical,"1,2,3,4,5,6,7","10,60,5,3,2,8,2",true,Happiness
+I can sing well,categorical,"Agree,Disagree","10,90",true,Skills

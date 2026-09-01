@@ -1,0 +1,7 @@
+variable,category,count,percentage
+Myopic,Yes,20,20
+Myopic,No,80,80
+Birth_Month,Jan-March,20,20
+Birth_Month,Apr-Jun,31,31
+Birth_Month,Jul-Sep,14,14
+Birth_Month,Oct-Dec,35,35

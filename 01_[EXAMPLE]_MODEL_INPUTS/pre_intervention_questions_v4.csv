@@ -1,0 +1,17 @@
+What do you think is your chance of getting breast cancer (`1` = lowest chance; `7` = highest chance),numerical,"1,2,3,4,5,6,7","110,110,110,110,110,110,110",true,Risk Perception
+"Would you say you agree that there is not much you can do to lower your chances of getting breast cancer 7-point Likert scale: 1 = Strongly disagree, 2 = Disagree, 3 = Somewhat disagree, 4 = Neither agree nor disagree, 5 = Somewhat agree, 6 = Agree, 7 = Strongly agree)",numerical,"1,2,3,4,5,6,7","110,110,110,110,110,110,110",true,Cancer Fatalism
+"Would you say you agree that there is not much you can do to lower your chances of dying from breast cancer 7-point Likert scale: 1 = Strongly disagree, 2 = Disagree, 3 = Somewhat disagree, 4 = Neither agree nor disagree, 5 = Somewhat agree, 6 = Agree, 7 = Strongly agree)",numerical,"1,2,3,4,5,6,7","110,110,110,110,110,110,110",true,Cancer Fatalism
+I do not have any family history of breast cancer  therefore I will not get breast cancer,categorical,"Agree,Disagree","110,110",true,Risk Perception
+I am still young  therefore I will not get breast cancer,categorical,"Agree,Disagree","110,110",true,Risk Perception
+I am still young  therefore I do not need to screen for breast cancer,categorical,"Agree,Disagree","110,110",true,Risk Perception
+I have given birth  therefore I will not get breast cancer,categorical,"Agree,Disagree","110,110",true,Risk Perception
+I have breastfed  therefore I will not get breast cancer,categorical,"Agree,Disagree","110,110",true,Risk Perception
+"I can prevent myself from getting breast cancer by eating healthily  
+Exercising  not drinking alcohol and not smoking",categorical,"Agree,Disagree","110,110",true,Prevention and Screening Knowledge
+If breast cancer is detected early  chances of surviving is high,categorical,"Agree,Disagree","110, 110",true,Prevention and Screening Knowledge
+Breast cancer screening is embarrassing,categorical,"Agree,Disagree","110,110",true,Screening Barriers
+Breast cancer screening is expensive,categorical,"Agree,Disagree","110,110",true,Screening Barriers
+Mammogram can trigger cancer cells to grow,categorical,"Agree,Disagree","110,110",true,Prevention and Screening Knowledge
+It is inconvenient for me to go for a mammogram. ,categorical,"Agree,Disagree","110,110",true,Screening Barriers
+I must have symptoms first before I decide to go for mammogram.  ,categorical,"Agree,Disagree","110,110",true,Prevention and Screening Knowledge
+I rather go for breast ultrasound because mammogram is painful.  ,categorical,"Agree,Disagree","110,110",true,Screening Barriers

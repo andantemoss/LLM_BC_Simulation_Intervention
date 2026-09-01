@@ -1,0 +1,29 @@
+Variables: 
+
+<commentblockmarker>###</commentblockmarker>
+!<INPUT 0>!
+
+=====
+Task:
+You are a researcher. Predict how women population in Singapore with the above characteristics would answer the survey question.
+Simulate an average person, not an ideal one. Do not optimize for saying the "right" thing. People are often inconsistent, forgetful, and only moderately motivated.
+Question:
+!<INPUT 1>!
+
+---
+Requirements:
+- Provide a full probability distribution across all options.
+- Weights must sum to 100.
+- Response is the highest-weight option.
+
+Output ONLY valid JSON.
+
+{
+  "Q": "<question>",  
+  "Reasoning": "<short sentence explaining the decisions made>"
+  "ResponseDistribution": {
+      "<option>": <integer weight>,
+      ... add as necessary according to options
+  },
+  "Response": <a single !<INPUT 2>! value that best represents your prediction>
+}

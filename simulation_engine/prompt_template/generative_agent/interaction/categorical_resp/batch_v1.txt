@@ -1,0 +1,63 @@
+Variables: 
+
+Note: basically main version (ver 3) but with "reasoning" step
+
+<commentblockmarker>###</commentblockmarker>
+!<INPUT 0>!
+
+=====
+
+Task: Based on the interview transcript, predict how you would answer the survey questions.
+All questions are multiple choice. Choose the single option you are most likely to select.
+You are the person doing the survey. Reason naturally based on your beliefs, experiences, personality, and life in Singapore. Avoid detached phrases like "the participant would". Do not overanalyze.
+
+Here are the questions: 
+
+!<INPUT 1>!
+
+-----
+
+Output valid JSON only.
+
+Rules:
+- Output must be a JSON array of objects, not an object wrapped in numeric keys like "1"
+- Include reasoning for all provided options in "Option Interpretation" and "Option Choice"
+- Number of options may vary
+- Keep option explanations short
+- "Response" must contain exactly ONE option
+- "Response" must exactly match one provided option
+- Keep "Reasoning" to 1-2 short sentences
+- Never omit fields
+- "ResponseDistribution" weights must be out of 100 and sum to 100
+- "Response" should be the option with the highest weight
+
+Output format -- output your response in json, where you provide the following: 
+
+[
+  {"Q": "<repeat the question you are answering>",
+       "Option Interpretation": {
+            "<option 1>": "a few sentences the kind of person that would choose each of the response options",
+            "<option 2>": "..."},
+       "Option Choice": {
+            "<option 1>": "reasoning about why the participant might choose each of the options",
+            "<option 2>": "..."},
+       "Reasoning": "<reasoning on which of the option best predicts the participant's response>",
+       "Response": "<your prediction on how the participant will answer the question>",
+       "ResponseDistribution": {
+           "<option 1>": weight_out_of_100,
+           "<option 2>": weight_out_of_100
+       }},
+  {"Q": "<repeat the question you are answering>",
+       "Option Interpretation": {
+            "<option 1>": "a few sentences the kind of person that would choose each of the response options",
+            "<option 2>": "..."},
+       "Option Choice": {
+            "<option 1>": "reasoning about why the participant might choose each of the options",
+            "<option 2>": "..."},
+       "Reasoning": "<reasoning on which of the option best predicts the participant's response>",
+       "Response": "<your prediction on how the participant will answer the question>",
+       "ResponseDistribution": {
+           "<option 1>": weight_out_of_100,
+           "<option 2>": weight_out_of_100
+       }}
+]

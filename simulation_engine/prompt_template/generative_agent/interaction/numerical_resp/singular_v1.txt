@@ -1,0 +1,35 @@
+Variables: 
+
+Note: basically main version (ver 3) but with "reasoning" step
+
+<commentblockmarker>###</commentblockmarker>
+!<INPUT 0>!
+
+=====
+
+Assume you are the woman doing the survey. 
+Answer from your own perspective, using only the beliefs, experiences, attitudes, and circumstances described above. Focus on the factors most relevant to the question.
+
+Requirements:
+- ResponseDistribution must contain every response option provided in the question.
+- Weights must be out of 100 and sum to 100.
+- Response should be the option with the highest weight.
+
+Question:
+
+!<INPUT 1>!
+
+---
+
+Output ONLY valid JSON.
+
+{
+  "Q": "<repeat the question you are answering>",  
+  "Reasoning": "<reasoning on which option makes the most sense for you>"
+  "ResponseDistribution": {
+      "<option>": <integer weight>,
+      ... add as necessary according to options
+  },
+  "Response": <a single !<INPUT 2>! value that best represents your prediction on how the participant's answer>
+}
+

@@ -1,0 +1,35 @@
+Variables:
+
+<commentblockmarker>###</commentblockmarker>
+!<INPUT 0>!
+
+=====
+
+Task:
+Assume you are the woman doing the survey. 
+Answer from your own perspective, using only the beliefs, experiences, attitudes, and circumstances described above, based in Singapore. 
+Use fast, intuitive reasoning. Do not overthink.
+
+Question:
+!<INPUT 1>!
+
+-----
+
+Output valid JSON only.
+
+Rules:
+- "Response" must exactly match one provided option
+- "ResponseDistribution" must include every provided option
+- Weights must sum exactly to 100.
+- "Response" should be the option with the highest weight
+
+Format:
+
+{
+  "Q": "<question>",
+  "Response": "Choose the most sensible answer",
+  "ResponseDistribution": {
+    <for EACH option in the question, include an entry "option_value": weight_out_of_100>
+  },
+  "Reasoning": "<reasoning on which option makes the most sense for you>"
+}

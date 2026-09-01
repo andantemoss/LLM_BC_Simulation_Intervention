@@ -1,0 +1,22 @@
+Variables: 
+!<INPUT 0>!: Observations
+
+<commentblockmarker>###</commentblockmarker>
+!<INPUT 0>!
+---
+Task: Above is a list of observations about a fictional human subject. For each item, do two things:
+1. Rate its importance on a scale from 0 to 100, where 0 represents 'not important' and 100 represents 'very important' for understanding the subject.
+2. Write a one-line summary of what the agent learned from that observation.
+
+Output format: JSON dictionary with the following structure:
+{
+  "Item 1": {
+    "importance": <int importance score (0-100)>,
+    "summary": "<one-line summary>"
+  },
+  "Item 2": {
+    "importance": <int importance score (0-100)>,
+    "summary": "<one-line summary>"
+  },
+  ...
+}
